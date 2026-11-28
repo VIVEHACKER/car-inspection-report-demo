@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#ffffff">
+  <title>차량 검수 리포트 시연</title>
+  <meta name="description" content="직원 검수 입력, 관리자 발급과 알림톡 발송, 고객용 모바일 리포트를 가상 데이터로 눌러 보는 시연판입니다.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">본문으로 건너뛰기</a>
+  <header class="band" id="band" aria-label="시연 안내"></header>
+  <main id="app" tabindex="-1"></main>
+  <div class="toast-region" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="lightbox" id="lightbox" aria-label="사진 크게 보기"></dialog>
+  <dialog class="confirm" id="confirm" aria-labelledby="confirm-title"></dialog>
+  <noscript><p class="noscript">이 시연은 자바스크립트를 켜야 움직입니다.</p></noscript>
+  <script src="data.js"></script>
+  <script src="score.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
