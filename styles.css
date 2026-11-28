@@ -655,6 +655,10 @@ a { color: inherit; -webkit-tap-highlight-color: transparent; }
 .cf-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 14px 20px 20px; }
 
 .noscript { padding: 24px 16px; }
+.boot { max-width: 640px; margin: 0 auto; padding: 32px 16px; color: var(--ink-2); }
+.boot h1 { margin: 0 0 12px; font-size: 22px; font-weight: 700; color: var(--ink); }
+.boot p { margin: 0 0 10px; font-size: 16px; line-height: 1.6; word-break: keep-all; }
+#app:not(:empty) ~ .boot { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
