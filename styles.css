@@ -658,6 +658,7 @@ a { color: inherit; -webkit-tap-highlight-color: transparent; }
 .boot { max-width: 640px; margin: 0 auto; padding: 32px 16px; color: var(--ink-2); }
 .boot h1 { margin: 0 0 12px; font-size: 22px; font-weight: 700; color: var(--ink); }
 .boot p { margin: 0 0 10px; font-size: 16px; line-height: 1.6; word-break: keep-all; }
+#app:empty { display: none; }
 #app:not(:empty) ~ .boot { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
